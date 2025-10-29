@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>שיעורי בית 15 – גרסת יוקרה</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- גופן יוקרתי -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- כוכבים זוהרים ברקע -->
+  <div class="stars">
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+  </div>
+
+  <!-- מסגרת ראשית – יוקרתית -->
+  <div id="mainBox">
+    
+    <!-- 1. שינוי צבע וביטול -->
+    <section class="feature">
+      <h2>1. שינוי צבע וביטול</h2>
+      <div class="button-group">
+        <button id="colorBtn" class="glow-btn">שנה צבע</button>
+        <button id="cancelBtn" class="glow-btn danger">ביטול</button>
+      </div>
+      <div id="myDiv" class="result-box"></div>
+    </section>
+
+    <!-- 2. שעון עצר -->
+    <section class="feature">
+      <h2>2. שעון עצר</h2>
+      <div id="timer" class="result-box">00:00</div>
+      <button onclick="startTimer()" class="glow-btn">התחל שעון עצר</button>
+    </section>
+
+    <!-- 3. customIndexOf -->
+    <section class="feature">
+      <h2>3. customIndexOf</h2>
+      <div class="input-group">
+        <input type="text" id="strInput" placeholder="הכנס מחרוזת" class="glass-input">
+        <input type="text" id="charInput" maxlength="1" placeholder="תו" class="glass-input">
+      </div>
+      <button onclick="runCustomIndexOf()" class="glow-btn">מצא אינדקס</button>
+      <div id="indexResult" class="result-box"></div>
+    </section>
+
+    <!-- 4. רשימת משתמשים -->
+    <section class="feature">
+      <h2>4. רשימת משתמשים</h2>
+      <button onclick="loadUsers()" class="glow-btn">טען משתמשים</button>
+      <ul id="usersList"></ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
